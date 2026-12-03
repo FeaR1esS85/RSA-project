@@ -1,0 +1,24 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.DS_Store
+
+# Third-party external benchmark repos (re-fetch via scripts/fetch_kao2014_data.sh)
+external/
+
+# Raw human exports (keep immutable & private/untracked until anonymized release)
+data/raw/*.csv
+data/processed/*.csv
+
+# Synthetic dry-run artifacts (reproducible locally via --mode synthetic; never mix with real data)
+data/synthetic/
+outputs/tables/*_synthetic.*
+outputs/tables/kao2014_verification.json
+outputs/tables/table*.tex
+outputs/figures/fig*.png
+outputs/figures/fig*.pdf
